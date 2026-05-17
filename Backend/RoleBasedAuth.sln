@@ -1,0 +1,40 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RoleBasedAuth.Api", "RoleBasedAuth.Api\RoleBasedAuth.Api.csproj", "{81AE3AD9-65EF-4065-B65F-E60329624426}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RoleBasedAuth.Application", "RoleBasedAuth.Application\RoleBasedAuth.Application.csproj", "{5E6955BC-D1C5-4800-864E-40D46EC0567C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RoleBasedAuth.Domain", "RoleBasedAuth.Domain\RoleBasedAuth.Domain.csproj", "{E605BEE4-593E-41E1-8AC1-4389A7D92D05}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RoleBasedAuth.Infrastructure", "RoleBasedAuth.Infrastructure\RoleBasedAuth.Infrastructure.csproj", "{010F2156-7F61-45FA-84AC-ECEC11C76850}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{81AE3AD9-65EF-4065-B65F-E60329624426}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{81AE3AD9-65EF-4065-B65F-E60329624426}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{81AE3AD9-65EF-4065-B65F-E60329624426}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{81AE3AD9-65EF-4065-B65F-E60329624426}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5E6955BC-D1C5-4800-864E-40D46EC0567C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5E6955BC-D1C5-4800-864E-40D46EC0567C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5E6955BC-D1C5-4800-864E-40D46EC0567C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5E6955BC-D1C5-4800-864E-40D46EC0567C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E605BEE4-593E-41E1-8AC1-4389A7D92D05}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E605BEE4-593E-41E1-8AC1-4389A7D92D05}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E605BEE4-593E-41E1-8AC1-4389A7D92D05}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E605BEE4-593E-41E1-8AC1-4389A7D92D05}.Release|Any CPU.Build.0 = Release|Any CPU
+		{010F2156-7F61-45FA-84AC-ECEC11C76850}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{010F2156-7F61-45FA-84AC-ECEC11C76850}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{010F2156-7F61-45FA-84AC-ECEC11C76850}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{010F2156-7F61-45FA-84AC-ECEC11C76850}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

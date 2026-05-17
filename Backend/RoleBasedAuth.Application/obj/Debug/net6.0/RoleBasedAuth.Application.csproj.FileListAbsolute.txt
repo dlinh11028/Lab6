@@ -1,0 +1,15 @@
+C:\Users\Admin\flutter\lab6\Backend\RoleBasedAuth.Application\bin\Debug\net6.0\RoleBasedAuth.Application.deps.json
+C:\Users\Admin\flutter\lab6\Backend\RoleBasedAuth.Application\bin\Debug\net6.0\RoleBasedAuth.Application.dll
+C:\Users\Admin\flutter\lab6\Backend\RoleBasedAuth.Application\bin\Debug\net6.0\RoleBasedAuth.Application.pdb
+C:\Users\Admin\flutter\lab6\Backend\RoleBasedAuth.Application\bin\Debug\net6.0\RoleBasedAuth.Domain.dll
+C:\Users\Admin\flutter\lab6\Backend\RoleBasedAuth.Application\bin\Debug\net6.0\RoleBasedAuth.Domain.pdb
+C:\Users\Admin\flutter\lab6\Backend\RoleBasedAuth.Application\obj\Debug\net6.0\RoleBasedAuth.Application.csproj.AssemblyReference.cache
+C:\Users\Admin\flutter\lab6\Backend\RoleBasedAuth.Application\obj\Debug\net6.0\RoleBasedAuth.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\flutter\lab6\Backend\RoleBasedAuth.Application\obj\Debug\net6.0\RoleBasedAuth.Application.AssemblyInfoInputs.cache
+C:\Users\Admin\flutter\lab6\Backend\RoleBasedAuth.Application\obj\Debug\net6.0\RoleBasedAuth.Application.AssemblyInfo.cs
+C:\Users\Admin\flutter\lab6\Backend\RoleBasedAuth.Application\obj\Debug\net6.0\RoleBasedAuth.Application.csproj.CoreCompileInputs.cache
+C:\Users\Admin\flutter\lab6\Backend\RoleBasedAuth.Application\obj\Debug\net6.0\RoleBasedAuth.Application.csproj.CopyComplete
+C:\Users\Admin\flutter\lab6\Backend\RoleBasedAuth.Application\obj\Debug\net6.0\RoleBasedAuth.Application.dll
+C:\Users\Admin\flutter\lab6\Backend\RoleBasedAuth.Application\obj\Debug\net6.0\refint\RoleBasedAuth.Application.dll
+C:\Users\Admin\flutter\lab6\Backend\RoleBasedAuth.Application\obj\Debug\net6.0\RoleBasedAuth.Application.pdb
+C:\Users\Admin\flutter\lab6\Backend\RoleBasedAuth.Application\obj\Debug\net6.0\ref\RoleBasedAuth.Application.dll

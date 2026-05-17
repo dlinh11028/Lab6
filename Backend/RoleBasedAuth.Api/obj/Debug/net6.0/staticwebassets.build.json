@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "n5rB0s1G4YAEJvvczxTMekKKd1hhWRkyGfY/8uXq9bA=",
+  "Source": "RoleBasedAuth.Api",
+  "BasePath": "_content/RoleBasedAuth.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
